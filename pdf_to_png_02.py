@@ -4,9 +4,9 @@ import os
 import fitz  # PyMuPDF
 
 # PDFファイルがあるディレクトリ
-pdf_dir = r'C:\\Users\\knk01040\\Desktop\\新聞記事_2022_10'
+pdf_dir = r'C:\\Users\\knk01040\\Desktop\\新聞記事_2020_08'
 # PNGファイルを保存するディレクトリ
-png_dir = r'C:\\Users\\knk01040\\Desktop\\png_新聞記事_2022_10'
+png_dir = r'C:\\Users\\knk01040\\Desktop\\png_新聞記事_2020_08'
 
 # PNGディレクトリが存在しない場合は作成
 if not os.path.exists(png_dir):
