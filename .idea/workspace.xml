@@ -4,13 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ad522289-1291-4b58-9e5e-823c931dac44" name="Changes" comment="pdf_to_png_02.py">
-      <change afterPath="$PROJECT_DIR$/.idea/gazou_ninsiki_01.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="ad522289-1291-4b58-9e5e-823c931dac44" name="Changes" comment="pdf_to_png_02">
+      <change beforePath="$PROJECT_DIR$/.idea/gazou_ninsiki_01.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gazou_ninsiki_01.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,18 +35,20 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
-    &quot;Python.pdf_to_png_01.executor&quot;: &quot;Debug&quot;,
-    &quot;Python.pdf_to_png_02.executor&quot;: &quot;Debug&quot;,
-    &quot;Python.pdf_to_png_desktop_01.executor&quot;: &quot;Debug&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_ADD_EXTERNAL_FILES": "true",
+    "Python.pdf_to_png_01.executor": "Debug",
+    "Python.pdf_to_png_02.executor": "Debug",
+    "Python.pdf_to_png_desktop_01.executor": "Debug",
+    "Python.png_to_text_01.executor": "Debug",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/knk01040/Desktop/Pycharm_Files/pythonProject_02/png_to_text_01.py",
+    "settings.editor.selected.configurable": "preferences.lookFeel"
   }
-}</component>
-  <component name="RunManager" selected="Python.pdf_to_png_02">
+}]]></component>
+  <component name="RunManager" selected="Python.png_to_text_01">
     <configuration name="pdf_to_png_01" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="gazou_ninsiki_01" />
       <option name="ENV_FILES" value="" />
@@ -116,8 +115,31 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
+    <configuration name="png_to_text_01" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="gazou_ninsiki_01" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../pythonProject_02" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/../pythonProject_02/png_to_text_01.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.png_to_text_01" />
         <item itemvalue="Python.pdf_to_png_02" />
         <item itemvalue="Python.pdf_to_png_01" />
         <item itemvalue="Python.pdf_to_png_desktop_01" />
@@ -132,6 +154,9 @@
     </attachedChunks>
   </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="SvnConfiguration">
+    <configuration>C:\Users\knk01040\AppData\Roaming\Subversion</configuration>
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="ad522289-1291-4b58-9e5e-823c931dac44" name="Changes" comment="" />
@@ -148,7 +173,23 @@
       <option name="project" value="LOCAL" />
       <updated>1722315064621</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="pdf_to_png_02.pypy">
+      <option name="closed" value="true" />
+      <created>1722315305285</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1722315305285</updated>
+    </task>
+    <task id="LOCAL-00003" summary="pdf_to_png_02">
+      <option name="closed" value="true" />
+      <created>1722331504128</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1722331504128</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -165,6 +206,8 @@
   <component name="VcsManagerConfiguration">
     <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
     <MESSAGE value="pdf_to_png_02.py" />
-    <option name="LAST_COMMIT_MESSAGE" value="pdf_to_png_02.py" />
+    <MESSAGE value="pdf_to_png_02.pypy" />
+    <MESSAGE value="pdf_to_png_02" />
+    <option name="LAST_COMMIT_MESSAGE" value="pdf_to_png_02" />
   </component>
 </project>
